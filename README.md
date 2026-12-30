@@ -1,73 +1,56 @@
-<h1 align="center">
-  <img src="https://github.com/JayantGoel001/JayantGoel001/blob/master/GIF/Earth.gif" width="24px"/>
-  𝐇𝐞𝐥𝐥𝐨, &lt;𝚌𝚘𝚍𝚎𝚛𝚜/&gt;!
-  <img src="https://github.com/JayantGoel001/JayantGoel001/blob/master/GIF/Handshake.gif" width="40px" />
-</h1>
+# Osama Hassan
 
-<br/>
-<br/>
+**Flutter Developer** with 3.5 years of experience building apps for Android, iOS, web, and desktop. I take them from the first build to Google Play and the App Store.
 
+[Portfolio](https://osama-hassan20.github.io) · [LinkedIn](https://www.linkedin.com/in/osama-hassan-0b4662285/) · [dev.osama.hassan@outlook.com](mailto:dev.osama.hassan@outlook.com)
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Architects+Daughter&color=7AF79A&size=30&lines=Hey!+It's+Osama+Hassan!;I'm+a+Flutter+Developer.........)](https://git.io/typing-svg)
+- 8 apps published on Google Play and the App Store
+- 13+ white-label client stores, set up and released with a desktop tool I built
+- Now building **Nabd**, an offline-first platform for clinics and medical centers
 
-<img align="right" height="250" width="400" alt="GIF" src="https://github.com/JayantGoel001/JayantGoel001/blob/master/GIF/code.gif"/>
+## Published apps
 
+<table>
+  <tr>
+    <td width="72"><img src="assets/mypet.png" width="56" alt=""></td>
+    <td><b>My Pet</b><br>Pet marketplace and veterinary services, 5K+ downloads</td>
+    <td><a href="https://play.google.com/store/apps/details?id=com.mdsoft.my_pet">Android</a> · <a href="https://apps.apple.com/eg/app/id6759252281">iOS</a></td>
+  </tr>
+  <tr>
+    <td><img src="assets/store.png" width="56" alt=""></td>
+    <td><b>MiniSoft Store</b><br>Multi-store shopping app for customers</td>
+    <td><a href="https://play.google.com/store/apps/details?id=com.mdsoft.mini_soft">Android</a> · <a href="https://apps.apple.com/eg/app/id6751745171">iOS</a></td>
+  </tr>
+  <tr>
+    <td><img src="assets/agent.png" width="56" alt=""></td>
+    <td><b>MiniSoft Agent</b><br>Orders, products, and sales for merchants</td>
+    <td><a href="https://play.google.com/store/apps/details?id=com.mdsoft.minisoft_agent">Android</a> · <a href="https://apps.apple.com/eg/app/id6790368634">iOS</a></td>
+  </tr>
+  <tr>
+    <td><img src="assets/atoz.png" width="56" alt=""></td>
+    <td><b>ATOZ</b><br>Logistics app for customers, drivers, and merchants</td>
+    <td><a href="https://play.google.com/store/apps/details?id=com.mdsoft.atoz">Android</a> · <a href="https://apps.apple.com/eg/app/id6752539074">iOS</a></td>
+  </tr>
+  <tr>
+    <td><img src="assets/jawahr.png" width="56" alt=""></td>
+    <td><b>Jawahr</b><br>Home services booking in Saudi Arabia, 3 connected apps</td>
+    <td><a href="https://play.google.com/store/apps/details?id=app.jawahr.com">Android</a> · <a href="https://apps.apple.com/eg/app/id1518043064">iOS</a></td>
+  </tr>
+  <tr>
+    <td><img src="assets/castle.png" width="56" alt=""></td>
+    <td><b>Craftsmen Castle</b><br>Rewards and points platform for craftsmen</td>
+    <td><a href="https://play.google.com/store/apps/details?id=com.iraqsoft.castle">Android</a> · <a href="https://apps.apple.com/eg/app/id1633835517">iOS</a></td>
+  </tr>
+</table>
 
-- 🔭 I’m currently working on **Flutter Developer**
-  
-- 🌱 I’m currently learning **Advanced Flutter**
+The code for these apps is private. The [portfolio](https://osama-hassan20.github.io) has screenshots and details.
 
-- 👯 𝙸’𝚖 𝚕𝚘𝚘𝚔𝚒𝚗𝚐 𝚝𝚘 𝚌𝚘𝚕𝚕𝚊𝚋𝚘𝚛𝚊𝚝𝚎 𝚘𝚗 **Flutter Mobile App**
-  
-- 💬 𝙰𝚜𝚔 𝙼𝚎 𝙰𝚋𝚘𝚞𝚝 𝙰𝚗𝚢𝚝𝚑𝚒𝚗𝚐 [here](mailto:osamahassan@outlook.com) ! 𝙸 𝚊𝚖 𝚑𝚊𝚙𝚙𝚢 𝚝𝚘 𝚑𝚎𝚕𝚙.
-  
-- ⚡ 𝙵𝚞𝚗 𝚏𝚊𝚌𝚝 : **𝙱𝚎𝚜𝚝 𝙿𝚊𝚛𝚝 𝙾𝚏 𝚃𝚑𝚎 𝙹𝚘𝚞𝚛𝚗𝚎𝚢 𝙸𝚜 : *𝙸𝚝 𝙴𝚗𝚍𝚜.***
-<br/>
-<br/>
+## What I work with
 
-
-
-###  Connect with me:
-<div id="badges">
-  <a href="https://github.com/osama-Hassan20">
-    <img src="https://img.shields.io/badge/Github-white?style=for-the-badge&logo=Github&logoColor=black" alt="Github Badge"/>
-  </a>
-  <a href="https://www.linkedin.com/in/osama-hassan-0b4662285/">
-    <img src="https://img.shields.io/badge/linkedin-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="Linkedin Badge"/>
-  </a>
-   
-   <a href="https://www.facebook.com/profile.php?id=100039207404467&mibextid=ZbWKwL">
-    <img src="https://img.shields.io/badge/Facebook-blue?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook Badge"/>
-  </a>
-</div>
-
-### Languages and Tools:
-[![My Skills](https://skillicons.dev/icons?i=flutter,dart,c,java,python,html,css&perline=5)](https://skillicons.dev)
-
-
-
-[![My Skills](https://skillicons.dev/icons?i=firebase,github,git,postman,figma,xd&perline=5)](https://skillicons.dev)
-<br/>
-<br/>
-### GitHub Streak Stats
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=osama-Hassan20&theme=radical)
-
-<br/>
-<br/>
-
-### 𝙶𝚒𝚝𝚑𝚞𝚋 𝚂𝚝𝚊𝚝𝚜:
-
-<p>
-    <img align="center" src="https://github-readme-stats-one-eta-59.vercel.app/api?username=osama-Hassan20&show_icons=true&hide_border=true&title_color=94b4a4&amp&icon_color=FFFFFF&amp&text_color=FFFFFF&amp&bg_color=000000&count_private=true&include_all_commits=true"/>
-    <img align="center" height="195px" src="https://github-readme-stats-lac-six-94.vercel.app/api/top-langs/?username=osama-Hassan20&text_color=FFFFFF&bg_color=000000&title_color=94b4a4&langs_count=15&layout=compact&hide_border=true" />
-</p>
-</details>
-<br/>
-
-![𝚐𝚒𝚝𝚑𝚞𝚋 𝚐𝚛𝚊𝚙𝚑](https://github-readme-activity-graph.vercel.app/graph?username=osama-Hassan20&theme=react-dark&hide_border=true&area=true)
-
-<br/>
-<br/>
-
-
+| | |
+| --- | --- |
+| **Flutter** | Dart, Bloc/Cubit, GetIt, GoRouter, responsive and adaptive UI |
+| **Architecture** | Clean Architecture, MVVM, SOLID |
+| **Data and real-time** | REST, Dio, Socket.IO, Firebase, SQLite (Sqflite, Drift) |
+| **Payments and maps** | Stripe, PayPal, Paymob, Google Maps |
+| **Release** | Google Play, App Store, TestFlight |
